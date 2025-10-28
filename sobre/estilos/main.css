@@ -1,0 +1,46 @@
+/* Definição de fontes base */
+body {
+    font-family: 'Open Sans', sans-serif;
+    margin: 0;
+    padding: 0;
+    /* Adicione um fundo escuro, se o seu modelo for escuro */
+    background-color: #333;
+    color: white;
+}
+
+/* --- Estilização dos Links da Equipe (Efeito 1) --- */
+
+.links-equipe a {
+    /* Define o tempo de transição (0.3s) para todas as propriedades */
+    transition: transform 0.3s ease-in-out; 
+    display: inline-block; /* Crucial para o scale funcionar */
+    padding: 10px;
+    margin: 10px;
+    color: skyblue;
+    text-decoration: none;
+}
+
+/* Requisito: Aumentar a escala em 1.1 no hover */
+.links-equipe a:hover {
+    transform: scale(1.1); /* Aplica o efeito */
+}
+
+/* --- Estilização das Novidades (Efeito 2) --- */
+
+.item-novidade {
+    /* Define a transição para a borda (ou box-shadow) */
+    transition: border-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out; 
+    border: 1px solid transparent; /* Borda inicial transparente */
+    padding: 15px;
+    margin: 10px;
+    background-color: #444;
+}
+
+/* Requisito: Exibir borda branca suavemente no hover */
+.item-novidade:hover {
+    border-color: white; /* Borda fica branca */
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5); /* Efeito suave de sombra, opcional */
+}
+
+/* Adicione aqui todos os seus media queries para responsividade */
+/* E o restante do CSS para o layout (cores, tamanhos, flexbox/grid) */
